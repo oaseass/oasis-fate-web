@@ -1,0 +1,23 @@
+{
+  "name": "oasis-fate-web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start -p ${PORT:-3000}",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "ai": "^3.4.9",
+    "@ai-sdk/openai": "^1.1.7",
+    "next": "^15.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "@types/react": "^18.2.66",
+    "@types/node": "^22.7.4"
+  }
+}
